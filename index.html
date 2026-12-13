@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Belajar konsep database dari dasar bersama Axel Abelard.">
+  <title>Belajar Database | Axel Abelard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Navigasi utama">
+        <a class="brand" href="#beranda"><span class="brand-symbol">◈</span><span>BELAJAR DATABASE</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+        <div class="nav-actions" id="navLinks">
+          <a class="login-link" href="#tentang">Tentang</a>
+          <a class="nav-button orange" href="#materi">Mulai Belajar</a>
+          <a class="nav-button yellow" href="#materi">Lihat Materi</a>
+          <a class="nav-button dark" href="#materi">Menu <span>☰</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="beranda">
+        <div class="hero-copy">
+          <span class="orange-bar"></span>
+          <p class="hero-kicker">PUSAT PEMBELAJARAN RPL</p>
+          <h1>KENALI<br> <span>DATABASE</span></h1>
+          <p class="hero-description">Pahami cara data disimpan, diatur, dan dihubungkan. Mulai perjalanan belajar database dari konsep paling dasar.</p>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi database" role="img">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="data-window window-back"><i></i><i></i><i></i><b></b><b></b><b></b></div>
+          <div class="database-stack">
+            <div class="db-top"><span></span><span></span><span></span></div>
+            <div class="db-layer layer-one"></div>
+            <div class="db-layer layer-two"></div>
+            <div class="db-layer layer-three"></div>
+          </div>
+          <div class="data-chip chip-one">SQL</div>
+          <div class="data-chip chip-two">01 / DATA</div>
+          <div class="tiny-spark spark-one">✦</div><div class="tiny-spark spark-two">✧</div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Ringkasan website">
+        <div class="stat"><strong>07</strong><b>Materi<br>Belajar</b></div>
+        <div class="stat"><strong>SQL</strong><b>Bahasa<br>Database</b></div>
+        <div class="stat"><strong>100%</strong><b>Belajar<br>Dari Dasar</b></div>
+        <div class="stat"><strong>1</strong><b>Tujuan: Paham<br>Database</b></div>
+      </section>
+
+      <section class="feature-row" id="materi">
+        <article class="feature feature-dark">
+          <p class="feature-kicker">MULAI DARI DASAR</p>
+          <h2>Apa Itu<br>Database?</h2>
+          <p>Kenali pengertian, fungsi, dan manfaat database dalam kehidupan sehari-hari.</p>
+          <button class="outline-button" data-topic="pengertian">Pelajari</button>
+        </article>
+        <div class="feature-visual" aria-label="Ilustrasi tabel database" role="img">
+          <div class="mini-table">
+            <div class="mini-table-head"><span>ID</span><span>NAMA</span><span>KELAS</span></div>
+            <div><span>01</span><span>Andi</span><span>XI</span></div>
+            <div><span>02</span><span>Sinta</span><span>XI</span></div>
+            <div><span>03</span><span>Raka</span><span>X</span></div>
+          </div>
+          <div class="visual-caption">DATA TERSUSUN RAPI</div>
+        </div>
+        <article class="feature feature-blue">
+          <p class="feature-kicker">TINGKATKAN PEMAHAMAN</p>
+          <h2>Materi<br>Database</h2>
+          <p>Jelajahi SQL, DBMS, komponen, dan relasi antartabel dengan penjelasan sederhana.</p>
+          <button class="outline-button light" data-topic="sql">Lihat Materi</button>
+        </article>
+      </section>
+
+      <section class="learning-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">PUSAT PEMBELAJARAN</p><h2>Jelajahi Materi</h2></div>
+          <label class="search-box"><span>⌕</span><input type="search" id="searchInput" placeholder="Cari materi..." autocomplete="off"></label>
+        </div>
+        <div class="topic-grid" id="topicGrid">
+          <article class="topic-card" data-title="Pengertian Database"><span class="number">01</span><h3>Pengertian Database</h3><p>Mengenal basis data dan cara penyimpanan data terstruktur.</p><button data-topic="pengertian">Baca materi ↗</button></article>
+          <article class="topic-card" data-title="Fungsi dan Manfaat Database"><span class="number">02</span><h3>Fungsi dan Manfaat</h3><p>Memahami kegunaan database untuk mengelola informasi.</p><button data-topic="fungsi">Baca materi ↗</button></article>
+          <article class="topic-card" data-title="Jenis-Jenis Database"><span class="number">03</span><h3>Jenis-Jenis Database</h3><p>Mengenal database relasional, NoSQL, hierarkis, dan jaringan.</p><button data-topic="jenis">Baca materi ↗</button></article>
+          <article class="topic-card" data-title="DBMS Database Management System"><span class="number">04</span><h3>DBMS</h3><p>Perangkat lunak untuk membuat dan mengelola database.</p><button data-topic="dbms">Baca materi ↗</button></article>
+          <article class="topic-card" data-title="Tabel Field Record Primary Key"><span class="number">05</span><h3>Komponen Database</h3><p>Memahami tabel, field, record, dan primary key.</p><button data-topic="komponen">Baca materi ↗</button></article>
+          <article class="topic-card" data-title="SQL Dasar"><span class="number">06</span><h3>SQL Dasar</h3><p>Mempelajari perintah SQL untuk mengolah data.</p><button data-topic="sql">Baca materi ↗</button></article>
+          <article class="topic-card" data-title="Relasi Antar Tabel"><span class="number">07</span><h3>Relasi Antar Tabel</h3><p>Mengenal hubungan antartabel dalam database relasional.</p><button data-topic="relasi">Baca materi ↗</button></article>
+        </div>
+        <p class="empty-state" id="emptyState" hidden>Materi tidak ditemukan. Coba kata kunci lain.</p>
+      </section>
+
+      <section class="detail-section" id="detailSection" hidden>
+        <button class="back-button" id="backButton">← Kembali ke daftar materi</button>
+        <p class="eyebrow">MATERI PEMBELAJARAN</p>
+        <h2 id="detailTitle"></h2>
+        <div class="detail-content" id="detailContent"></div>
+      </section>
+
+      <section class="about" id="tentang">
+        <div><p class="eyebrow">TENTANG WEBSITE</p><h2>Belajar Database</h2><p>Website pembelajaran dasar database yang dirancang untuk membantu pelajar memahami konsep pengelolaan data secara sederhana dan bertahap.</p></div>
+        <div class="author"><span>DIBUAT OLEH</span><strong>Axel Abelard</strong><small>SMK MUHAMMADIYAH 2 · XI RPL 2</small></div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> BELAJAR DATABASE</span><span>DIBUAT OLEH AXEL ABELARD</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
